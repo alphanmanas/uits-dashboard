@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>UİTS Dashboard</title>
+<style>
+body{font-family:Arial;background:#f4f7fb;margin:0;padding:20px}
+h1{font-size:28px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.card{background:#e63946;color:#fff;padding:15px;border-radius:10px;cursor:pointer}
+.sub{margin-top:20px}
+</style>
+</head>
+<body>
+
+<h1>Türkiye İnşaat Tedarik Sistemi</h1>
+
+<div class="grid">
+<div class="card" onclick="show('beton')">Beton</div>
+<div class="card" onclick="show('celik')">Çelik</div>
+<div class="card" onclick="show('izolasyon')">İzolasyon</div>
+</div>
+
+<div id="content" class="sub"></div>
+
+<script>
+function show(x){
+let c=document.getElementById("content")
+if(x=="beton"){
+c.innerHTML="C30<br>C35<br>Prekast"
+}
+if(x=="celik"){
+c.innerHTML="B420C<br>IPE<br>HEA"
+}
+if(x=="izolasyon"){
+c.innerHTML="Membran<br>Bitüm<br>Poliüretan"
+}
+}
+</script>
+
+</body>
+</html>
